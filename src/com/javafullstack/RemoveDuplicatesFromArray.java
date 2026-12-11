@@ -35,9 +35,7 @@ public class RemoveDuplicatesFromArray {
         int write = 1;
 
         for (int read = 1; read < nums.length; read++) {
-
             if (nums[read] != nums[write - 1]) {
-
                 nums[write] = nums[read];
                 write++;
             }
